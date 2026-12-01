@@ -19,6 +19,43 @@
 .social-icons a:last-child{margin-right:0}.social-icons a:hover{background-color:white;
     color:black;
     transform: scale(1.2)}
+
+.blog-entry {
+  margin-top: 0.75rem;
+}
+
+.blog-entry a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.35rem 0.9rem;
+  border-radius: 999px;
+  border: 1px solid rgba(4, 51, 97, 0.25);
+  color: #043361;
+  font-size: 0.92rem;
+  font-weight: 500;
+  transition: background-color 0.15s ease, border-color 0.15s ease, transform 0.15s ease;
+}
+
+.blog-entry a:hover {
+  background-color: rgba(4, 51, 97, 0.06);
+  border-color: rgba(4, 51, 97, 0.5);
+  color: #043361;
+  transform: translateY(-1px);
+}
+
+@media (prefers-color-scheme: dark) {
+  .blog-entry a {
+    border-color: rgba(62, 183, 240, 0.3);
+    color: #3eb7f0;
+  }
+
+  .blog-entry a:hover {
+    background-color: rgba(62, 183, 240, 0.1);
+    border-color: rgba(62, 183, 240, 0.6);
+    color: #3eb7f0;
+  }
+}
     /*
     .social-icons a:after {
         content: '';

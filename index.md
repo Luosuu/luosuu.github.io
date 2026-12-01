@@ -13,6 +13,8 @@ I am currently a Research Scientist Intern at ByteDance Seed LLM Infra, where I 
 During my undergraduate studies, I interned at the [Systems & Networking Research Group, Microsoft Research Asia](https://www.microsoft.com/en-us/research/group/systems-and-networking-research-group-asia/).
 I also spent one year in Japan as an exchange student at [The University of Electro-Communications, Tokyo](https://www.uec.ac.jp/eng/), where I was supervised by [Prof. Yoichi Haneda](https://www.uec.ac.jp/eng/research/introduction/opal-ring/0006341.html) at [UEC Sound Media Lab](http://www.hanedalab.inf.uec.ac.jp/).
 
+I occasionally share technical notes on ML systems, distributed training, and performance engineering on [my blog](/blog/).
+
 ## Research Interests
 
 - **Systems for ML:** data management for ML, distributed ML systems, HPC for ML
@@ -20,8 +22,9 @@ I also spent one year in Japan as an exchange student at [The University of Elec
 
 ## News
 
+- **[Nov. 2026]** I presented [LLMProf](https://sc26.conference-program.com/presentation/?id=pap579&sess=sess230) at Supercomputing 2026 in Chicago.
 - **[Oct. 2026]** I presented [VeXact](https://github.com/verl-project/vexact) in the talk "[When Rollout and Training Disagree: Lessons from Building a Mismatch-Free RL Engine](https://events.linuxfoundation.org/pytorch-conference-north-america/program/schedule/?id=1257767)" at PyTorch Conference North America 2026 in San Jose!
-- **[Aug. 2026]** I gave a talk on LLMProf, "[Low Overhead, Continuous Profiling for AI Services](./assets/files/LLMProf_Inferact_26.pdf)", at [Inferact](https://inferact.ai/).
+- **[Aug. 2026]** I gave a talk, "[Low Overhead, Continuous Profiling for AI Services](./assets/files/LLMProf_Inferact_26.pdf)", at [Inferact](https://inferact.ai/).
 - **[July. 2026]** LLMProf is accepted at SC'26.
 - **[May. 2026]** [VeXact](https://github.com/verl-project/vexact) is open source.
 - **[Nov. 2025]** Proton is accepted at CGO'26.
