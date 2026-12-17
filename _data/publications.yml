@@ -1,21 +1,22 @@
 main:
-  - title: "LLMPROF: Identifying Performance Bottlenecks in LLM Serving Systems with Top-Down Profiling"
-    authors: <strong>Tianle Zhong</strong>, Mao Lin, Hao Wu, Keren Zhou, Geoffrey Fox
-    conference_short: SC
-    conference: The International Conference for High Performance Computing, Networking, Storage, and Analysis (Supercomputing), 2026
-    # pdf: https://arxiv.org/abs/2605.14220
-    # code: https://github.com/verl-project/vexact
-    # bibtex: ./assets/files/diagnosing_training_inference_mismatch.bib
-    image: ./assets/img/llmprof_design.png
-
-  - title: "Diagnosing Training Inference Mismatch in LLM Reinforcement Learning"
+  - title: "Demystifying Training-Inference Mismatch in LLM Reinforcement Learning via a Zero-Mismatch Reference"
     authors: <strong>Tianle Zhong</strong>, Neiwen Ling, Yifan Pi, Zijun Wei, Tianshu Yu, Geoffrey Fox, Peng Wu, Xiao Yu
-    conference_short: arXiv
-    conference: arXiv preprint arXiv:2605.14220, 2026
+    conference_short: ICLR
+    conference: The Fifteenth International Conference on Learning Representations (ICLR), 2027
     pdf: https://arxiv.org/abs/2605.14220
     code: https://github.com/verl-project/vexact
     bibtex: ./assets/files/diagnosing_training_inference_mismatch.bib
     image: ./assets/img/train_reward.png
+    
+  - title: "LLMPROF: Identifying Performance Bottlenecks in LLM Serving Systems with Top-Down Profiling"
+    authors: <strong>Tianle Zhong</strong>, Mao Lin, Hao Wu, Keren Zhou, Geoffrey Fox
+    conference_short: SC
+    conference: The International Conference for High Performance Computing, Networking, Storage, and Analysis (Supercomputing), 2026
+    pdf: https://www.computer.org/csdl/proceedings-article/sc/2026/478900b771/2lkuAGyZtra
+    slides: ./assets/files/LLMProf_Inferact_26.pdf
+    talk: https://sc26.conference-program.com/presentation/?id=pap579&sess=sess230
+    bibtex: ./assets/files/llmprof.bib
+    image: ./assets/img/llmprof_design.png
 
   - title: "Proton: Towards Multi-level, Adaptive Profiling for Triton"
     authors: Keren Zhou, <strong>Tianle Zhong</strong>, Hao Wu, Jihyeong Lee, Yue Guan, Yufei Ding, Corbin Robeck, Jeff Niu, Phil Tillet
@@ -41,23 +42,23 @@ main:
     poster: ./assets/files/MLSys_Youmu_Poster.pdf
     # notes: Oral Presentation
 
-  - title: "Reimu: Optimizing Data I/O for LLM Datasets on Remote Storage"
-    authors: <strong>Tianle Zhong</strong>, Jiechen Zhao, Xindi Guo, Qiang Su, Geoffrey Fox
-    conference_short: AIOps
-    conference: Cloud Intelligence/AIOps Workshop (Co-located with ASPLOS'24).
-    pdf: ./assets/files/AIOps_24.pdf
-    # code: https://github.com/MrGiovanni/ContinualLearning
-    bibtex: ./assets/files/reimu.bib
-    image: ./assets/img/aiops_design.png
-    # notes: Early Accept
+  # - title: "Reimu: Optimizing Data I/O for LLM Datasets on Remote Storage"
+  #   authors: <strong>Tianle Zhong</strong>, Jiechen Zhao, Xindi Guo, Qiang Su, Geoffrey Fox
+  #   conference_short: AIOps
+  #   conference: Cloud Intelligence/AIOps Workshop (Co-located with ASPLOS'24).
+  #   pdf: ./assets/files/AIOps_24.pdf
+  #   # code: https://github.com/MrGiovanni/ContinualLearning
+  #   bibtex: ./assets/files/reimu.bib
+  #   image: ./assets/img/aiops_design.png
+  #   # notes: Early Accept
 
-  - title: "Spherical Convolutional Recurrent Neural Network for Real-Time Sound Source Tracking"
-    authors: <strong>Tianle Zhong</strong>, Israel Mendoza Velzquez, Yi Ren, Hctor M. Prez Meana, Yoichi Haneda
-    conference_short: ICASSP
-    conference: IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP), 2022.
-    pdf: https://ieeexplore.ieee.org/document/9747845
-    # code: https://github.com/yaoyao-liu/class-incremental-learning/tree/main/mnemonics-training
-    # page: https://class-il.mpi-inf.mpg.de/mnemonics/
-    bibtex: ./assets/files/icassp_2022.bib
-    # notes: Oral Presentation
-    image: ./assets/img/zhong2-p5-zhong-large.gif
+  # - title: "Spherical Convolutional Recurrent Neural Network for Real-Time Sound Source Tracking"
+  #   authors: <strong>Tianle Zhong</strong>, Israel Mendoza Velzquez, Yi Ren, Hctor M. Prez Meana, Yoichi Haneda
+  #   conference_short: ICASSP
+  #   conference: IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP), 2022.
+  #   pdf: https://ieeexplore.ieee.org/document/9747845
+  #   # code: https://github.com/yaoyao-liu/class-incremental-learning/tree/main/mnemonics-training
+  #   # page: https://class-il.mpi-inf.mpg.de/mnemonics/
+  #   bibtex: ./assets/files/icassp_2022.bib
+  #   # notes: Oral Presentation
+  #   image: ./assets/img/zhong2-p5-zhong-large.gif

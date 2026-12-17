@@ -56,6 +56,123 @@
     color: #3eb7f0;
   }
 }
+
+.experience-timeline {
+  list-style: none;
+  margin: 0 0 24px;
+  padding: 2px 0 0 20px;
+  position: relative;
+}
+
+.experience-timeline .exp-item {
+  position: relative;
+  padding-bottom: 14px;
+}
+
+.experience-timeline .exp-item:last-child {
+  padding-bottom: 0;
+}
+
+.experience-timeline .exp-item:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  left: -16px;
+  top: 15px;
+  bottom: -7px;
+  width: 1.5px;
+  background-color: rgba(4, 51, 97, 0.2);
+}
+
+.experience-timeline .exp-item::before {
+  content: "";
+  position: absolute;
+  left: -19.25px;
+  top: 7px;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: #043361;
+  box-shadow: 0 0 0 3px #ffffff;
+  z-index: 1;
+}
+
+.experience-timeline .exp-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.25rem 1rem;
+}
+
+.experience-timeline .exp-org {
+  font-weight: 600;
+  color: #043361;
+}
+
+.experience-timeline .exp-org a {
+  color: inherit;
+}
+
+.experience-timeline .exp-org a:hover {
+  color: #069;
+  text-decoration: underline;
+}
+
+.experience-timeline .exp-period {
+  font-size: 0.9rem;
+  color: #6b7280;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.experience-timeline .exp-role {
+  margin-top: 2px;
+  font-size: 0.95rem;
+  color: #595959;
+}
+
+.experience-timeline .exp-sep {
+  margin: 0 0.25rem;
+  opacity: 0.6;
+}
+
+.experience-timeline .exp-team {
+  font-style: italic;
+}
+
+.experience-timeline .exp-summary {
+  margin-top: 4px;
+  font-size: 0.9rem;
+  color: #6b7280;
+}
+
+@media (prefers-color-scheme: dark) {
+  .experience-timeline .exp-item:not(:last-child)::after {
+    background-color: rgba(62, 183, 240, 0.28);
+  }
+
+  .experience-timeline .exp-item::before {
+    background-color: #3eb7f0;
+    box-shadow: 0 0 0 3px #20212b;
+  }
+
+  .experience-timeline .exp-org {
+    color: #eeeff0;
+  }
+
+  .experience-timeline .exp-org a:hover {
+    color: #3eb7f0;
+  }
+
+  .experience-timeline .exp-period,
+  .experience-timeline .exp-summary {
+    color: #9ca3af;
+  }
+
+  .experience-timeline .exp-role {
+    color: #c7cad1;
+  }
+}
     /*
     .social-icons a:after {
         content: '';

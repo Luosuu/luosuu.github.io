@@ -4,24 +4,17 @@ layout: homepage
 
 ## About Me
 
-Greetings! I am a final-year Ph.D. candidate in Computer Science advised by [Prof. Geoffrey Fox](https://engineering.virginia.edu/faculty/geoffrey-c-fox). I also work closely with [Prof. Keren Zhou](https://www.jokeren.tech/).
+Greetings! I am a final-year Ph.D. candidate in Computer Science at the University of Virginia, advised by [Prof. Geoffrey Fox](https://engineering.virginia.edu/faculty/geoffrey-c-fox) and working closely with [Prof. Keren Zhou](https://www.jokeren.tech/). My research focuses on **LLM training systems**, including large-scale pre-training/RL, performance profiling, and system–ML co-design.
 
-Before joining UVA, I received my B.Eng. in Computer Science and B.Sc. in Applied Mathematics from the [University of Electronic Science and Technology of China](https://en.uestc.edu.cn/) in 2022.
+I am currently a Research Scientist Intern at ByteDance Seed LLM Infra, working on internal scalable multimodal MoE pre-training and RL infrastructure as well as open-source systems including [VeOmni](https://veomni.readthedocs.io/en/latest/key_features/ep_fsdp2.html), [VeXact](https://github.com/verl-project/vexact), [VeRL](https://github.com/verl-project/verl), FlashAttention, and Triton. I also share technical notes on [my blog](/blog/).
 
-I am currently a Research Scientist Intern at ByteDance Seed LLM Infra, where I work on open-source systems including [VeOmni](https://veomni.readthedocs.io/en/latest/key_features/ep_fsdp2.html), [VeXact](https://github.com/verl-project/vexact), and [VeRL](https://github.com/verl-project/verl), as well as internal infrastructure for scalable multimodal MoE pre-training and RL. I also contribute to FlashAttention and Triton. 
+{% include_relative _includes/experiences.md %}
 
-During my undergraduate studies, I interned at the [Systems & Networking Research Group, Microsoft Research Asia](https://www.microsoft.com/en-us/research/group/systems-and-networking-research-group-asia/).
-I also spent one year in Japan as an exchange student at [The University of Electro-Communications, Tokyo](https://www.uec.ac.jp/eng/), where I was supervised by [Prof. Yoichi Haneda](https://www.uec.ac.jp/eng/research/introduction/opal-ring/0006341.html) at [UEC Sound Media Lab](http://www.hanedalab.inf.uec.ac.jp/).
-
-I occasionally share technical notes on ML systems, distributed training, and performance engineering on [my blog](/blog/).
-
-## Research Interests
-
-- **Systems for ML:** data management for ML, distributed ML systems, HPC for ML
-- **System-ML Co-design:** new ML paradigms efficient with hardware
+{% include_relative _includes/education.md %}
 
 ## News
 
+- **[Dec. 2026]** [VeXact](https://github.com/verl-project/vexact) is accepted at ICLR'27.
 - **[Nov. 2026]** I presented [LLMProf](https://sc26.conference-program.com/presentation/?id=pap579&sess=sess230) at Supercomputing 2026 in Chicago.
 - **[Oct. 2026]** I presented [VeXact](https://github.com/verl-project/vexact) in the talk "[When Rollout and Training Disagree: Lessons from Building a Mismatch-Free RL Engine](https://events.linuxfoundation.org/pytorch-conference-north-america/program/schedule/?id=1257767)" at PyTorch Conference North America 2026 in San Jose!
 - **[Aug. 2026]** I gave a talk, "[Low Overhead, Continuous Profiling for AI Services](./assets/files/LLMProf_Inferact_26.pdf)", at [Inferact](https://inferact.ai/).
