@@ -14,7 +14,7 @@
       <span class="exp-period">{{ item.period }}</span>
     </div>
     <div class="exp-role">
-      {{ item.role }}{% if item.team %} <span class="exp-sep">·</span> <span class="exp-team">{{ item.team }}</span>{% endif %}
+      {{ item.role }}{% if item.team or item.location %} <span class="exp-sep">·</span> <span class="exp-team">{{ item.team }}{% if item.team and item.location %}, {% endif %}{{ item.location }}</span>{% endif %}
     </div>
     {% if item.summary %}
     <div class="exp-summary">{{ item.summary }}</div>
